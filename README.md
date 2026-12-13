@@ -200,5 +200,5 @@ All design knobs live in [`config/design.json`](config/design.json):
 
 <div align="center">
 <br>
-<sub>Made by <a href="https://github.com/ViDem02">@ViDem02</a> · Victor Gabriele De Matteis</sub>
+<sub>Made by <a href="https://github.com/victorgabrieledematteis">@victorgabrieledematteis</a> · Victor Gabriele De Matteis</sub>
 </div>
